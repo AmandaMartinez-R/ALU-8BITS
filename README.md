@@ -1,6 +1,6 @@
 # 🧠 Unidade Lógica e Aritmética (ULA) de 8 bits
 
-🎬 **Vídeo explicativo:** 
+🎬 **Vídeo explicativo:** https://youtu.be/l1N0KwGdIC0
 
 ---
 ![imagem da alu completa](../ALU-8BITS/assets/ALU-completa.png)
