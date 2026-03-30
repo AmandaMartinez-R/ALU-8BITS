@@ -3,8 +3,9 @@
 🎬 **Vídeo explicativo:** 
 
 ---
+![imagem da alu completa](../ALU-8BITS/assets/ALU-completa.png)
 
-
+<p align="center">AlU Completa - Desenvolvida pelo autor, 2026</p>
 # Introdução
 
 A Unidade Lógica e Aritmética (ULA) é um dos principais componentes de um processador, responsável por executar operações matemáticas e lógicas fundamentais.
